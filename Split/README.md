@@ -42,10 +42,10 @@ Layer|Spin|Tap|Hold|Override
 **Game**|Volume|Mute|Base
 **Calc**|←→|+
 **Fn**|Undo|^S
-*Ctrl*|*Zoom*|***^0***||override tap
-*Shift*|↔||*native*
-***Alt***|***Find***|***^F***||override both
-***Gui***|***^+←→***|***←***||override both
+*Ctrl*|*Zoom*|***^0***||tap
+*Shift*|↔|||*native*
+***Alt***|***Find***|***^F***||both
+***Gui***|***^+←→***|***←***||both
 
 Color|Length|Meaning|34|Keycaps
 ---:|:---:|:---|---:|:---
