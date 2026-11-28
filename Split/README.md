@@ -49,11 +49,11 @@ Layer|Spin|Tap|Hold|Override
 
 Color|Length|Meaning|34|Keycaps
 ---:|:---:|:---|---:|:---
-**Green**|∞|Leader Go|**7**|1.75 U
-**Green**|Blip|Base Alphas|**4**|1.5 U
+**Green**|Blip|Base Return|**7**|1.75 U
+**Green**|∞|Leader Go|**4**|1.5 U
 **Blue**|Blip|Game Lock|**4**|1.25 U
 **Blue**|∞|Oz Lock|**19**|1 U
-**Red**|∞|Calc Lock
+**Red**|Blip|Calc Lock
 **Red**|∞|Caps Lock
 
 ### Shortwave
