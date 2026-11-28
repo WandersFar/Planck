@@ -37,15 +37,15 @@ Dance|Mouse|Home End
 
 Layer|Spin|Tap|Hold|Override
 ---:|:---:|:---:|:---:|:---
-**Oz**|BS Del|Mute|Game on hold
-**Base**|↕|Mute|Game on hold
-**Game**|Volume|Mute|Base on hold
+**Oz**|BS Del|Mute|Game
+**Base**|↕|Mute|Game
+**Game**|Volume|Mute|Base
 **Calc**|←→|+
 **Fn**|Undo|^S
-*Ctrl*|*Zoom*|***^0***|override tap
+*Ctrl*|*Zoom*|***^0***||override tap
 *Shift*|↔||*native*
-***Alt***|***Find***|***^F***|override both
-***Gui***|***^+←→***|***←***|override both
+***Alt***|***Find***|***^F***||override both
+***Gui***|***^+←→***|***←***||override both
 
 Color|Length|Meaning|34|Keycaps
 ---:|:---:|:---|---:|:---
