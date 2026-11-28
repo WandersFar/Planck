@@ -40,12 +40,12 @@ Layer|Spin|Tap|Hold|Override
 **Base**|↕|Mute|Game
 **Game**|Volume|Mute|Base
 **Oz**|BS Del|^Z
-**Fn**|^Z ^Y|^S
+**Fn**|^← ^→||+
 **Calc**|←→||+
 *Ctrl*|*Zoom*|***^0***||tap
 *Shift*|↔
 ***Alt***|***+F3 F3***|***^F***||both
-***Gui***|***^← ^→***||***+***|both
+***Gui***|***^Z ^Y***|***^S***||both
 
 Color|Length|Meaning|34|Keycaps
 ---:|:---:|:---|---:|:---
