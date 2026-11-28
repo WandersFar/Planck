@@ -43,7 +43,7 @@ Layer|Spin|Tap|Hold|Override
 **Calc**|←→|+
 **Fn**|Undo|^S
 *Ctrl*|*Zoom*|***^0***||tap
-*Shift*|↔|||*native*
+*Shift*|↔
 ***Alt***|***Find***|***^F***||both
 ***Gui***|***^+←→***|***←***||both
 
