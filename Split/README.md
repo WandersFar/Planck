@@ -40,7 +40,7 @@ Layer|Spin|Tap|Hold|Override
 **Oz**|BS Del|Mute|Game
 **Base**|↕|Mute|Game
 **Game**|Volume|Mute|Base
-**Calc**|←→|+
+**Calc**|←→||+
 **Fn**|Undo|^S
 *Ctrl*|*Zoom*|***^0***||tap
 *Shift*|↔
