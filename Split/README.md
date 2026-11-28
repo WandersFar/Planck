@@ -35,7 +35,7 @@ Dance|Mouse|Home End
 **Tap-Tap**|Tap Middle Click|**^** File Jump
 **Tap-Hold**|Tap Right Click|**+^** File Select
 
-Layer|Spin|Tap|Hold|Implementation
+Layer|Spin|Tap|Hold|Override
 ---:|:---:|:---:|:---:|:---
 **Oz**|BS Del|Mute|Game on hold
 **Base**|↕|Mute|Game on hold
