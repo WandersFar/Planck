@@ -44,7 +44,7 @@ Layer|Spin|Tap|Hold|Override
 **Calc**|←→||+
 *Ctrl*|*Zoom*|***^0***||tap
 *Shift*|↔
-***Alt***|***Find***|***^F***||both
+***Alt***|***+F3 F3***|***^F***||both
 ***Gui***|***^←→***||***+***|both
 
 Color|Length|Meaning|34|Keycaps
