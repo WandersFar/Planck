@@ -42,10 +42,10 @@ Layer|Spin|Tap|Hold|Override
 **Oz**|BS Del|^Z
 **Fn**|^←→||Shift
 **Calc**|←→||Shift
-*Ctrl*|*Zoom*|***^0***||tap
+*Ctrl*|*Zoom*|***^0***||Tap
 *Shift*|*Horizontal*
-***Alt***|***Find***|***^F***||both
-***Gui***|***Undo***|***^S***||both
+***Alt***|***Find***|***^F***||Both
+***Gui***|***Undo***|***^S***||Both
 
 Color|Length|Meaning|34|Keycaps
 ---:|:---:|:---|---:|:---
