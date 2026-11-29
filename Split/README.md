@@ -47,13 +47,13 @@ Layer|Spin|Tap|Hold|Override
 ***Alt***|***Find***|***^F***||Both
 ***Gui***|***Undo***|***^S***||Both
 
-Color|Length|Meaning|34|Keycaps
+Color|Length|Meaning|||
 ---:|:---:|:---|---:|:---
-**Green**|Blip|Base Return|**7**|1.75 U
-**Green**|∞|Leader Go|**4**|1.5 U
-**Blue**|Blip|Game Lock|**4**|1.25 U
-**Blue**|∞|Oz Lock|**19**|1 U
-**Red**|Blip|Calc Lock
+**Green**|Blip|Base Return|**34**|**Keycaps**
+**Green**|∞|Leader Go|**7**|1.75 U
+**Blue**|Blip|Game Lock|**4**|1.5 U
+**Blue**|∞|Oz Lock|**4**|1.25 U
+**Red**|Blip|Calc Lock|**19**|1 U
 **Red**|∞|Caps Lock
 
 ### Shortwave
