@@ -14,7 +14,7 @@
 
 *[Wrap like a bento](https://www.amazon.com/s?k=reversible+furoshiki) to protect keycaps. Total height = width.*
 
-Ethernet cable length should be shoulder-width, 1.5 feet.
+Ethernet cable length should be shoulder width, 1.5 feet.
 
 ***3 cm*** *In > Out =* ***18°*** *tent.* ***1 cm*** *Bottom > Top =* ***-8–10°*** *tilt.*
 
