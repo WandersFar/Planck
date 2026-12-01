@@ -14,7 +14,7 @@
 
 [**Ethernet cable**](https://www.amazon.com/Lysymixs-Ethernet-Centers-Network-Enterprise/dp/B0CY22XNMJ) *length should be shoulder width, 1.5 feet.*
 
-[**EVA case**](https://www.amazon.com/Evanice-shockproof-case，Suitable-electronic-instruments/dp/B094Y4WDL1) *metric: 12 cm long x 7.5 cm wide x 6.54 cm deep
+*Metric: 12 cm long x 7.5 cm wide x 6.54 cm deep
 Imperial: 4.75" long x 3" wide x 2.575" deep*
 
 ***3 cm*** *In > Out =* ***18°*** *tent.* ***1 cm*** *Bottom > Top =* ***-8–10°*** *tilt.*
