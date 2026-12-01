@@ -14,9 +14,9 @@
 
 *[Wrap like a bento](https://www.amazon.com/s?k=reversible+furoshiki) to protect keycaps. Total height = width.*
 
-Ethernet cable length should be shoulder width, 1.5 feet.
+[Ethernet cable](https://www.amazon.com/Lysymixs-Ethernet-Centers-Network-Enterprise/dp/B0CY22XNMJ) length should be shoulder width, 1.5 feet.
 
-EVA case dimensions in cm: 12 long x 7.5 wide x 6.54 deep
+[EVA case](https://www.amazon.com/Evanice-shockproof-case，Suitable-electronic-instruments/dp/B094Y4WDL1) dimensions in cm: 12 long x 7.5 wide x 6.54 deep
 
 ***3 cm*** *In > Out =* ***18°*** *tent.* ***1 cm*** *Bottom > Top =* ***-8–10°*** *tilt.*
 
