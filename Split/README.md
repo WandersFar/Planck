@@ -16,7 +16,7 @@
 
 Ethernet cable length should be shoulder width, 1.5 feet.
 
-EVA case dimensions in cm: 12 long x 6 wide x 6.54 deep
+EVA case dimensions in cm: 12 long x 7.5 wide x 6.54 deep
 
 ***3 cm*** *In > Out =* ***18°*** *tent.* ***1 cm*** *Bottom > Top =* ***-8–10°*** *tilt.*
 
