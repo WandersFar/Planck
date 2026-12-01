@@ -14,7 +14,7 @@
 
 [**Ethernet cable**](https://www.amazon.com/Lysymixs-Ethernet-Centers-Network-Enterprise/dp/B0CY22XNMJ) *length should be shoulder width, 1.5 feet.*
 
-***Metric:*** *12 cm x 7.5 cm x 6.54 cm* ***Imperial:*** *4.75" x 3" x 2.575"*
+***Metric:*** *12 cm x 7.5 cm x 6.54 cm* ***Inches:*** *4.75" x 3" x 2.575"*
 
 ***3 cm*** *In > Out =* ***18°*** *tent.* ***1 cm*** *Bottom > Top =* ***-8–10°*** *tilt.*
 
