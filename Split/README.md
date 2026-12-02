@@ -27,7 +27,7 @@ Bottom Outside|Top Inside|Bottom Inside|+ 2 layers Cherry MX
 **2**|Arrows|Left, Right
 **4**|Symbol|Tilde, Colon, Quote, Pipe
 **4**|Unicode|Dash, Quote, Open & Close Dialog
-**4**|Basic|Backspace, Enter Escpe, Delete, Tab
+**4**|Basic|Backspace, Enter Esc, Delete, Tab
 **4**|Special|!F4 Tskmngr, Ins Menu, Caps, Switch
 
 Dance|Mouse|Home End
