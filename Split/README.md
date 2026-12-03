@@ -8,7 +8,7 @@
 
 [**RJ45 sockets**](https://github.com/tompi/cheapino/blob/master/doc/orderingguide.md) *under top inside corners. Top outside flat.*
 
-[**Ethernet cable**](https://www.amazon.com/Lysymixs-Ethernet-Centers-Network-Enterprise/dp/B0CY22XNMJ) *length should be shoulder width, 1.5 feet.*
+[**Ethernet cable**](https://www.amazon.com/Lysymixs-Ethernet-Centers-Network-Enterprise/dp/B0CY22XNMJ) *length is shoulder width, 1.5 feet.*
 
 [**Magnets**](https://www.amazon.com/s?k=adhesive+magnets) *to join halves. Use hollow space for cable storage.*
 
