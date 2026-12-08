@@ -18,7 +18,7 @@
 
 ***3 cm*** *In > Out =* ***18°*** *tent.* ***1 cm*** *Bottom > Top =* ***-8–10°*** *tilt.*
 
-Q P Flat|Z /|Trackpoint|Rotary
+Flat Q P|Z /|RJ45|Rotary
 :---:|:---:|:---:|:---:
 0 cm|1 cm|3 cm|4 cm
 
