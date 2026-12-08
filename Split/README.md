@@ -6,7 +6,7 @@
 
 [**Magnets**](https://www.amazon.com/s?k=adhesive+magnets) *join halves for cable storage.*
 
-[**Ethernet cable**](https://www.amazon.com/Lysymixs-Ethernet-Centers-Network-Enterprise/dp/B0CY22XNMJ) *1.5 feet, shoulder width.*
+[**1.5 ft Ethernet cable**](https://www.amazon.com/Lysymixs-Ethernet-Centers-Network-Enterprise/dp/B0CY22XNMJ) *shoulder width.*
 
 [**RJ45 sockets**](https://github.com/tompi/cheapino/blob/master/doc/orderingguide.md) *top inside corners.*
 
