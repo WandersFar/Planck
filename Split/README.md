@@ -18,7 +18,7 @@
 
 ***3 cm*** *In > Out =* ***18°*** *tent.* ***1 cm*** *Bottom > Top =* ***-8–10°*** *tilt.*
 
-Q P|Z /|Trackpoint|Rotary
+Q P Flat|Z /|Trackpoint|Rotary
 :---:|:---:|:---:|:---:
 0 cm|1 cm|3 cm|4 cm
 
