@@ -4,7 +4,7 @@
 
 [**Trackpoint**](https://store.sprintek.com/Checkout.aspx) [***2 tp*** *= data, clock (rst, l, m, r)* ***+ 2 3v3, gnd***](https://redd.it/1wln421)
 
-[**Magnets**](https://www.amazon.com/s?k=adhesive+magnets) *join halves for cable storage.*
+[**Magnets**](https://www.amazon.com/s?k=adhesive+magnets) *join halves for storage.*
 
 [**1.5 ft Ethernet cable**](https://www.amazon.com/Lysymixs-Ethernet-Centers-Network-Enterprise/dp/B0CY22XNMJ) *shoulder width.*
 
