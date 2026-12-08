@@ -19,7 +19,7 @@ Q P|Z /|RJ45|Knob|In > Out 3cm tent|Z > Q 1cm tilt
 :---:|:---:|:---:|:---:|:---:|:---:
 0cm|1cm|3cm|4cm|18°|-8–10°
 
-Color|Length|Meaning|||
+Color|Length|Meaning||Shortwave
 ---:|:---:|:---|---:|:---
 **Green**|Blip|Base Return|**34**|**Keycaps**
 **Green**|∞|Leader Go|**7**|1.75 U
