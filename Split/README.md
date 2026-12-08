@@ -12,11 +12,11 @@
 
 ***12 cm*** *x* ***7.5 cm*** *x* ***6.54 cm*** or ***4.75"*** *x* ***3"*** *x* ***2.575"***
 
-***3 cm*** *In > Out =* ***18°*** *tent.* ***1 cm*** *Bottom > Top =* ***-8–10°*** *tilt.*
+***3 cm*** ***1 cm***
 
-Flat Q P|Z /|RJ45|Rotary|In > Out
-:---:|:---:|:---:|:---:|:---:
-0 cm|1 cm|3 cm|4 cm|18° tent
+Flat Q P|Z /|RJ45|Rotary|In > Out|Z > Q
+:---:|:---:|:---:|:---:|:---:|:---:
+0 cm|1 cm|3 cm|4 cm|18° tent|-8–10° tilt
 
 18|Combos|Base Layer
 ---:|:---:|:---
