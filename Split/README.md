@@ -13,7 +13,7 @@
 Length|Width|Height
 :---:|:---:|:---:
 12 cm|7.5 cm|6.54 cm
-4.75"|3"|2.575"
+4.75 inches|3 inches|2.575 inches
 
 Q P|Z /|RJ45|Knob|In > Out 3cm tent|Z > Q 1cm tilt
 :---:|:---:|:---:|:---:|:---:|:---:
