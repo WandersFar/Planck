@@ -17,7 +17,7 @@ Length|Width|Height
 
 Q P|Z /|RJ45|Knob|In > Out 3cm tent|Z > Q 1cm tilt
 :---:|:---:|:---:|:---:|:---:|:---:
-flat|1 cm|3 cm|4 cm|18°|-8–10°
+0cm|1cm|3cm|4cm|18°|-8–10°
 
 Color|Length|Meaning|||
 ---:|:---:|:---|---:|:---
