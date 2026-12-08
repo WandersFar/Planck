@@ -4,7 +4,7 @@
 
 [**Trackpoint**](https://store.sprintek.com/Checkout.aspx) [***2 tp*** *= data, clock (rst, l, m, r)* ***+ 2 3v3, gnd***](https://redd.it/1wln421)
 
-[**RGB**](https://www.aliexpress.us/item/3256805596856612.html) *50 pcs, 8 mm frosted. Best value, uniform light.*
+[**RGB**](https://www.aliexpress.us/item/3256805596856612.html) *50 pcs, 8 mm frosted. Best value, diffused light.*
 
 [**RJ45 sockets**](https://github.com/tompi/cheapino/blob/master/doc/orderingguide.md) *with* [**1.5 ft Patch Cable**](https://www.amazon.com/Lysymixs-Ethernet-Centers-Network-Enterprise/dp/B0CY22XNMJ) *shoulder width apart.*
 
