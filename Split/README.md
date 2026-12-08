@@ -16,7 +16,7 @@
 
 Q P|Z /|RJ45|Knob|In>Out|Z > Q
 :---:|:---:|:---:|:---:|:---:|:---:
-0 cm|1 cm|3 cm|4 cm|18° tent|-8–10° tilt
+flat|1 cm|3 cm|4 cm|18° tent|-8–10° tilt
 
 18|Combos|Base Layer
 ---:|:---:|:---
