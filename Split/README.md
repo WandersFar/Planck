@@ -14,7 +14,7 @@
 
 ***3 cm*** ***1 cm***
 
-QP|Z/|RJ45|Knob|In>Out|Z>Q
+Q P|Z/|RJ45|Knob|In>Out|Z>Q
 :---:|:---:|:---:|:---:|:---:|:---:
 flat|1cm|3cm|4cm|18° tent|-8–10° tilt
 
