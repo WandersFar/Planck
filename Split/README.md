@@ -18,9 +18,9 @@
 
 ***3 cm*** *In > Out =* ***18°*** *tent.* ***1 cm*** *Bottom > Top =* ***-8–10°*** *tilt.*
 
-Bottom Outside|Top Inside|Bottom Inside
-:---:|:---:|:---:
-1 cm|3 cm|4 cm
+Top Out|Bottom Out|Top In|Bottom In
+:---:|:---:|:---:|:---:
+0 cm|1 cm|3 cm|4 cm
 
 18|Combos|Base Layer
 ---:|:---:|:---
