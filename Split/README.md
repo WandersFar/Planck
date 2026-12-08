@@ -19,6 +19,15 @@ Q P|Z /|RJ45|Knob|In > Out 3cm tent|Z > Q 1cm tilt
 :---:|:---:|:---:|:---:|:---:|:---:
 0cm|1cm|3cm|4cm|18°|-8–10°
 
+Color|Length|Meaning|||
+---:|:---:|:---|---:|:---
+**Green**|Blip|Base Return|**34**|**Keycaps**
+**Green**|∞|Leader Go|**7**|1.75 U
+**Blue**|Blip|Game Lock|**4**|1.5 U
+**Blue**|∞|Oz Lock|**4**|1.25 U
+**Red**|Blip|Calc Lock|**19**|1 U
+**Red**|∞|Caps Lock
+
 18|Combos|Base Layer
 ---:|:---:|:---
 **2**|Arrows|Left, Right
@@ -45,15 +54,6 @@ Dance|Mouse|Home End
 **Hold**|Register Left Drag|**+** Line Select
 **Tap-Tap**|Tap Middle Click|**^** File Jump
 **Tap-Hold**|Tap Right Click|**+^** File Select
-
-Color|Length|Meaning|||
----:|:---:|:---|---:|:---
-**Green**|Blip|Base Return|**34**|**Keycaps**
-**Green**|∞|Leader Go|**7**|1.75 U
-**Blue**|Blip|Game Lock|**4**|1.5 U
-**Blue**|∞|Oz Lock|**4**|1.25 U
-**Red**|Blip|Calc Lock|**19**|1 U
-**Red**|∞|Caps Lock
 
 ### Shortwave
 
