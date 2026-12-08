@@ -12,9 +12,9 @@
 
 ***12 cm*** *x* ***7.5 cm*** *x* ***6.54 cm*** or ***4.75"*** *x* ***3"*** *x* ***2.575"***
 
-Q P|Z /|RJ45|Knob|In > Out 3 cm|Z > Q 1 cm
+Q P|Z /|RJ45|Knob|In > Out 3cm tent|Z > Q 1cm tilt
 :---:|:---:|:---:|:---:|:---:|:---:
-flat|1cm|3cm|4cm|18° tent|-8–10° tilt
+flat|1cm|3cm|4cm|18°|-8–10°
 
 18|Combos|Base Layer
 ---:|:---:|:---
