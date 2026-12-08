@@ -6,7 +6,7 @@
 
 [**RGB**](https://www.aliexpress.us/item/3256805596856612.html) *50 pcs best, 8 mm frosted: hides imperfections.*
 
-[**RJ45 sockets**](https://github.com/tompi/cheapino/blob/master/doc/orderingguide.md) *under top inside corners. Top outside flat.*
+[**RJ45 sockets**](https://github.com/tompi/cheapino/blob/master/doc/orderingguide.md) *under top inside corners.*
 
 [**Ethernet cable**](https://www.amazon.com/Lysymixs-Ethernet-Centers-Network-Enterprise/dp/B0CY22XNMJ) *length is shoulder width, 1.5 feet.*
 
