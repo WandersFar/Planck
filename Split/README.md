@@ -36,6 +36,13 @@ Color|Length|Meaning|||
 **4**|Basic|Backspace, Enter Esc, Delete, Tab
 **4**|Special|!F4 Tskmngr, Ins Menu, Caps, Switch
 
+Dance|Mouse|Home End
+---:|:---:|:---
+**Tap**|Tap Left Click|Line Jump
+**Hold**|Register Left Drag|**+** Line Select
+**Tap-Tap**|Tap Middle Click|**^** File Jump
+**Tap-Hold**|Tap Right Click|**+^** File Select
+
 Layer|Spin|Tap|Hold|Override
 ---:|:---:|:---:|:---:|:---
 **Base**|↕|Mute|Game
@@ -47,13 +54,6 @@ Layer|Spin|Tap|Hold|Override
 *Shift*|*Horizontal*
 ***Alt***|***Find***|***^F***||Both
 ***Gui***|***Undo***|***^S***||Both
-
-Dance|Mouse|Home End
----:|:---:|:---
-**Tap**|Tap Left Click|Line Jump
-**Hold**|Register Left Drag|**+** Line Select
-**Tap-Tap**|Tap Middle Click|**^** File Jump
-**Tap-Hold**|Tap Right Click|**+^** File Select
 
 ### Shortwave
 
