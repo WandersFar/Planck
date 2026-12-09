@@ -12,8 +12,8 @@
 
 Case Size|Length|Height|Thickness
 ---:|:---:|:---:|:---:
-**Metric**|12 cm|6–7.5 cm|6.6 cm
 **Imperial**|4.8 inches|2.4–3 inches|2.6 inches
+**Metric**|12 cm|6–7.5 cm|6.6 cm
 
 Q P|Z /|RJ45|Knob|In > Out 3cm tent|Z > Q 1cm tilt
 :---:|:---:|:---:|:---:|:---:|:---:
