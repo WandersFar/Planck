@@ -13,7 +13,7 @@
 Size|Length|Width|Thickness
 ---:|:---:|:---:|:---:
 **Metric**|12 cm|6–7.5 cm|6.54 cm
-**Imperial**|4.75 inches|2.362–3 inches|2.575 inches
+**Imperial**|4.75 inches|2.37–3 inches|2.575 inches
 
 Q P|Z /|RJ45|Knob|In > Out 3cm tent|Z > Q 1cm tilt
 :---:|:---:|:---:|:---:|:---:|:---:
