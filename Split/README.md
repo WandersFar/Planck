@@ -28,7 +28,7 @@ Color|Length|Meaning||Shortwave
 **Red**|Blip|Calc Lock|**19**|1 U
 **Red**|∞|Caps Lock
 
-18|Combos|Base Layer (*only first 8 are new*)
+20|Combos|Base Layer (*only first 8 are new*)
 ---:|:---:|:---
 **4**|Arrows|Left, Right, Game Left, Game Right
 **4**|Symbol|Tilde, Colon, Quote, Pipe
