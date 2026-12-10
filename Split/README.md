@@ -30,7 +30,7 @@ Color|Length|Meaning||Shortwave
 
 18|Combos|Base Layer (*only first 8 are new*)
 ---:|:---:|:---
-**2**|Arrows|Left, Right, Game Left, Game Right
+**4**|Arrows|Left, Right, Game Left, Game Right
 **4**|Symbol|Tilde, Colon, Quote, Pipe
 **4**|Unicode|Dash, Quote, Open & Close Dialog
 **4**|Basic|Backspace, Enter Esc, Delete, Tab
