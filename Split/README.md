@@ -4,9 +4,9 @@
 
 [**Trackpoint**](https://store.sprintek.com/Checkout.aspx) [***2 tp*** *= data, clock (rst, l, m, r)* ***+ 2 3v3, gnd***](https://redd.it/1wln421)
 
-[**RGB**](https://www.aliexpress.us/item/3256805596856612.html) *8 mm frosted, 50 pcs.* [**Magnets**](https://www.amazon.com/s?k=adhesive+magnets) *join halves for storage.*
-
 [**RJ45 sockets**](https://github.com/tompi/cheapino/blob/master/doc/orderingguide.md) *with* [**1.5 ft patch cable**](https://www.amazon.com/Lysymixs-Ethernet-Centers-Network-Enterprise/dp/B0CY22XNMJ) *shoulder width apart.*
+
+[**RGB**](https://www.aliexpress.us/item/3256805596856612.html) *8 mm frosted, 50 pcs.* [**Magnets**](https://www.amazon.com/s?k=adhesive+magnets) *join halves for storage.*
 
 Case Size|Rows|Columns|Thickness
 ---:|:---:|:---:|:---:
