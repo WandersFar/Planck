@@ -28,10 +28,10 @@ Color|Length|Meaning||Shortwave
 **Red**|Blip|Calc Lock|**19**|1 U
 **Red**|∞|Caps Lock
 
-18|Combos|*only Arrows and Symbol are new*
+18|Combos|*only Arrows and Symbols are new*
 ---:|:---:|:---
 **2**|Arrows|Left, Right
-**4**|Symbol|Tilde, Colon, Quote, Pipe
+**4**|Symbols|Tilde, Colon, Quote, Pipe
 **4**|Unicode|Dash, Quote, Open & Close Dialog
 **4**|Basic|Backspace, Enter Esc, Delete, Tab
 **4**|Special|!F4 Tskmngr, Ins Menu, Caps, Switch
