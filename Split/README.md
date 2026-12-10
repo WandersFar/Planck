@@ -28,7 +28,7 @@ Color|Length|Meaning||Shortwave
 **Red**|Blip|Calc Lock|**19**|1 U
 **Red**|∞|Caps Lock
 
-18|Combos|Base Layer (*only first 6 are new*)
+18|Combos|*only first 6 are new*
 ---:|:---:|:---
 **2**|Arrows|Left, Right
 **4**|Symbol|Tilde, Colon, Quote, Pipe
