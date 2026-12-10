@@ -1,6 +1,6 @@
-[**Shortwave**](#shortwave) *34 keys, 20 combos, 3.75 u high* ![Shortwave](https://github.com/WandersFar/Planck/blob/main/Split/KLE/34Shortwave.png)
+[**Shortwave**](#shortwave) *34 keys, 18 combos, 3.75 u high* ![Shortwave](https://github.com/WandersFar/Planck/blob/main/Split/KLE/34Shortwave.png)
 
-[**Minmax**](#minmax) *34 keys, 20 combos, 3 u high* ![Minmax](https://github.com/WandersFar/Planck/blob/main/Split/KLE/34Minmax.png) ***8*** *= 6 Japclm + 2 spin =* ***RJ45*** *= 6x3 + 1 5v rgb + 2 tp =* ***12***
+[**Minmax**](#minmax) *34 keys, 18 combos, 3 u high* ![Minmax](https://github.com/WandersFar/Planck/blob/main/Split/KLE/34Minmax.png) ***8*** *= 6 Japclm + 2 spin =* ***RJ45*** *= 6x3 + 1 5v rgb + 2 tp =* ***12***
 
 [**Trackpoint**](https://store.sprintek.com/Checkout.aspx) [***2 tp*** *= data, clock (rst, l, m, r)* ***+ 2 3v3, gnd***](https://redd.it/1wln421)
 
@@ -28,9 +28,9 @@ Color|Length|Meaning||Shortwave
 **Red**|Blip|Calc Lock|**19**|1 U
 **Red**|∞|Caps Lock
 
-20|Combos|Base Layer (*only first 8 are new*)
+18|Combos|Base Layer (*only first 6 are new*)
 ---:|:---:|:---
-**4**|Arrows|Left, Right, Game Left, Game Right
+**2**|Arrows|Left, Right
 **4**|Symbol|Tilde, Colon, Quote, Pipe
 **4**|Unicode|Dash, Quote, Open & Close Dialog
 **4**|Basic|Backspace, Enter Esc, Delete, Tab
