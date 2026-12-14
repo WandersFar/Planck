@@ -50,7 +50,7 @@ Layer|Spin|Tap|Hold|Override
 **Calc**|←→||Shift
 *Ctrl*|*Zoom*|***^0***||Tap
 *Shift*|*Horizontal*
-***Alt***|***Find***|***^F***||Both
+***Alt***|***Find***|||Spin
 ***Gui***|***Undo***|***^S***||Both
 
 ### Shortwave
