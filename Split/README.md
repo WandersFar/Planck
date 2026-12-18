@@ -43,11 +43,11 @@ Dance|Mouse|Home End
 
 Layer|Spin|Tap|Hold|Override
 ---:|:---:|:---:|:---:|:---
+**Calc**|←→||Shift
 **Base**|↕|Mute|Game
 **Game**|Volume|Mute|Base
 **Oz**|BS Del|^Z
 **Fn**|^←→||Shift
-**Calc**|←→||Shift
 *Ctrl*|*Zoom*|***^0***||Tap
 *Shift*|*Horizontal*
 ***Alt***|***Find***|||Spin
