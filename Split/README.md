@@ -24,7 +24,6 @@ Color|Length|Meaning||Shortwave
 **Green**|∞|Leader Go|**4**|1.5 U
 **Blue**|Blip|Game Lock|**4**|1.25 U
 **Blue**|∞|Oz Lock|**19**|1 U
-**Red**|Blip|Calc Lock
 
 18|Combos|*only Arrows and Symbols are new*
 ---:|:---:|:---
