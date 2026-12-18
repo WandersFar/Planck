@@ -19,12 +19,12 @@ Q P|Z /|RJ45|Knob|In > Out 3cm tent|Z > Q 1cm tilt
 
 Color|Length|Meaning||Shortwave
 ---:|:---:|:---|---:|:---
-**Green**|Blip|Base Return|**34**|**Keycaps**
-**Green**|∞|Leader Go|**7**|1.75 U
-**Blue**|Blip|Game Lock|**4**|1.5 U
-**Blue**|∞|Oz Lock|**4**|1.25 U
-**Red**|Blip|Calc Lock|**19**|1 U
-**Red**|∞|Caps Lock
+**Red**|∞|Caps Lock|**34**|**Keycaps**
+**Green**|Blip|Base Return|**7**|1.75 U
+**Green**|∞|Leader Go|**4**|1.5 U
+**Blue**|Blip|Game Lock|**4**|1.25 U
+**Blue**|∞|Oz Lock|**19**|1 U
+**Red**|Blip|Calc Lock
 
 18|Combos|*only Arrows and Symbols are new*
 ---:|:---:|:---
